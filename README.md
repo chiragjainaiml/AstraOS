@@ -1,50 +1,77 @@
 ﻿# AstraOS
 
-AstraOS is a Python and PySide6 based Windows desktop productivity application.
+**A Windows desktop productivity workspace built with Python and PySide6.**
 
-## Modules
-- Dashboard
+AstraOS brings everyday productivity tools and system information together in one desktop application.
+
+## Features
+
+- Dashboard and system overview
+- AI Assistant interface
 - Smart File Manager
 - Task Manager
 - App Launcher
 - System Monitor
-- Advanced System Monitor
 - Automation Center
-- AI Assistant
 - Settings
-- Backup and Restore
 
-## Requirements for development
-- Python 3.11+
-- PySide6
+## Download
+
+Get the Windows release from the [AstraOS v1.0.0 GitHub Release](https://github.com/chiragjainaiml/AstraOS/releases/tag/v1.0.0).
+
+Download: [AstraOS optimized Windows ZIP](https://github.com/chiragjainaiml/AstraOS/releases/download/v1.0.0/AstraOS_v1.0.0_Optimized.zip)
+
+Extract the ZIP and launch `AstraOS.exe`.
+
+## Technology
+
+- Python 3.11
+- PySide6 / Qt
+- SQLite
 - psutil
+- PyInstaller
 - pytest
 
 ## Run from source
 
-Activate the virtual environment and run:
+1. Install Python 3.11.
+2. Clone this repository.
+3. Create and activate a virtual environment.
+4. Install dependencies from `requirements.txt`.
+5. Run `python main.py`.
 
-    python main.py
+Example PowerShell commands:
 
-## Run tests
+```powershell
+git clone https://github.com/chiragjainaiml/AstraOS.git
+cd AstraOS
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+python main.py
+```
 
-    python -m pytest tests -v
+## Tests
 
-## Windows executable
+Run:
 
-The packaged application is located in:
+```powershell
+python -m pytest -q --import-mode=importlib tests
+```
 
-    dist/AstraOS/AstraOS.exe
+The v1.0.0 release was verified with 38 passing automated tests.
 
-Run AstraOS.exe to launch the desktop application.
+## Documentation
 
-## AI Assistant
+- [Architecture](docs/ARCHITECTURE.md)
+- [Installation](docs/INSTALLATION.md)
+- [Testing](docs/TESTING.md)
+- [Release notes](docs/RELEASE_NOTES_v1.0.0.md)
 
-Online AI requires your own valid API configuration.
-Without it, the assistant uses its available offline functionality.
-Never put API keys directly into source code.
+## Project status
 
-## Safety
+The v1.0.0 Windows release is published. The optimized release package and application launch were verified.
 
-Review file-operation previews before confirming actions.
-Keep backups of important files and databases.
+## License
+
+No open-source license has been declared yet. All rights remain with the project owner unless a license is added.
